@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David's Home Services | Professional Handyman</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="sticky-header">
+    <div class="header-wrapper">
+        <div class="logo-section">
+            <img src="tools icon.png" alt="Tools Icon" class="logo-icon">
+            <h1 class="logo-text">D.H.S</h1>
+        </div>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        
+        <nav class="desktop-nav" id="navMenu">
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>Expert Care for Your Home</h2>
+        <p>A wide range of home maintenance and repair services handled with precision and care. I treat every home as if it were my own.</p>
+        <a href="mailto:david.bizmail.01@gmail.com" class="btn-primary">Get a Free Quote</a>
+    </div>
+</section>
+
+<section id="about" class="about-section">
+<div class="container">
+    <div class="about-content">
+        <div class="status-badge" style="margin-bottom: 1rem;">THE CRAFTSMAN</div>
+        <h2>Reliable Help for Your Home</h2>
+        <p>I’m David, and I believe that every home deserves honest, high-quality care. With years of experience as a professional handyman, I’ve learned that no job is too small to be done right.</p>
+        <p>My philosophy is simple: <strong>Honest Work and Reliable Results.</strong> Whether it's a leaky faucet that's been bothering you for weeks or a custom installation project, I show up on time, respect your space, and ensure the job is finished to your satisfaction.</p>
+        <ul class="about-values">
+            <li>✓ Clear, upfront pricing</li>
+            <li>✓ Respectful of your home and time</li>
+            <li>✓ Professional & fully insured</li>
+        </ul>
+    </div>
+</div>
+</section>
+
+<hr class="section-divider">
+
+<section id="services" class="services">
+    <div class="container">
+        <div class="status-badge" style="display: block; margin: 0 auto 1rem; width: fit-content;">OUR EXPERTISE</div>
+        <h2 style="text-align: center; color: var(--primary-navy); font-size: 2.5rem; margin-bottom: 3rem;">What I Can Do For You</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🛠️</div>
+                <h3>General Repairs</h3>
+                <p>Small fixes that make a big difference in your daily comfort.</p>
+                <ul class="service-list">
+                    <li>Drywall patching & repair</li>
+                    <li>Door hardware & locks</li>
+                    <li>Cabinet hinge adjustment</li>
+                    <li>Furniture assembly</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🚰</div>
+                <h3>Plumbing & Electric</h3>
+                <p>Updating fixtures and fixing minor issues safely and quickly.</p>
+                <ul class="service-list">
+                    <li>Faucet & showerhead replacement</li>
+                    <li>Garbage disposal repair</li>
+                    <li>Light fixture & ceiling fans</li>
+                    <li>Smart doorbell installation</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🏡</div>
+                <h3>Home Maintenance</h3>
+                <p>Preventative care to keep your property in top shape year-round.</p>
+                <ul class="service-list">
+                    <li>Gutter cleaning & repair</li>
+                    <li>Weather stripping</li>
+                    <li>Deck staining & sealing</li>
+                    <li>Filter & battery changes</li>
+                </ul>
+            </div>
+        </div>
+        
+        <p style="text-align: center; margin-top: 3rem; font-style: italic; color: var(--text-charcoal);">
+            Don't see what you're looking for? <a href="#contact" style="color: var(--accent-gold); font-weight: bold;">Ask me!</a> I handle a wide range of custom tasks.
+        </p>
+    </div>
+</section>
+
+<hr class="section-divider">
+
+<section id="service-area" class="area-section">
+    <div class="container">
+        <div class="area-content-centered">
+            <div class="status-badge" style="margin: 0 auto 1rem; width: fit-content;">WHERE I WORK</div>
+            <h2>Serving the Local Community</h2>
+            <p>I provide reliable home services to residential properties within a 20-mile radius of the downtown area. If you're nearby, I'm ready to help!</p>
+            
+            <div class="location-lists">
+                <ul class="location-column">
+                    <li><strong>Main Areas:</strong></li>
+                    <li>Philadelphia</li>
+                    <li>Montgomery County</li>
+                    <li>Delaware County</li>
+                    <li>Bucks County</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr class="section-divider">
+
+<section id="contact" class="contact-section">
+    <div class="container">
+        <h2 style="text-align: center; color: var(--primary-navy);">Request a Quote</h2>
+        <p style="text-align: center; margin-bottom: 2rem;">Tell me about your project, and I'll get back to you with an estimate.</p>
+        
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="email@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="service">Service Needed</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a service...</option>
+                    <option value="repair">General Repair</option>
+                    <option value="maintenance">Maintenance</option>
+                    <option value="installation">Installation</option>
+                    <option value="other">Other / Not Sure</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Project Details</label>
+                <textarea id="message" name="message" rows="5" placeholder="Describe what you need help with..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%;">Send Request</button>
+        </form>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <h3 class="logo-text" style="color: var(--white); font-size: 1.5rem;">David's Home Services</h3>
+            <p>Honest Work. Reliable Results. Every Time.</p>
+            <div class="status-badge" style="margin-top: 1rem;">LICENSED & INSURED</div>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-social">
+            <h4>Connect With Me</h4>
+            <div class="social-icons">
+                <a href="#" class="social-link" title="Facebook">FB</a>
+                <a href="#" class="social-link" title="Nextdoor">ND</a>
+            </div>
+            <p style="margin-top: 1.5rem;"><strong>Phone:</strong> 267-314-7890</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 David's Home Services. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+<button id="backToTop" title="Go to top">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
